@@ -1,6 +1,6 @@
 **INDICE**
 ---
-1. [Introducción](https://github.com/UrielML/proyecto_demo/wiki/1.-Introduccion)
+1. Introducción
     1. Planteamiento del problema
        1. Objetivos
 2. Diseño 
